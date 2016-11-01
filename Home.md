@@ -1,19 +1,14 @@
 Welcome to the SLING wiki!
 =========================
 
-SLING    is powerful  technology invented    in  JDollar  by  wilmix jemin  j for  cloud  computing at  year  2016.
+SLING is powerful Programming Language invented in JDollar by wilmix jemin j for Remotewebappplication at year 2016.
 
+SLING is focused on modules which are
 
-SLING   is  focused   on modules  which  are
+a) ERP => BSTAR
 
-
-a)  ERP  => BSTAR
-
-b)  CRM => CSTAR
+b) CRM => CSTAR
 
 c) ECOMMERCE => ESTAR
 
-D)  Advanced Business=> SDOLLAR
-
-
-
+D) Advanced Business=> SDOLLAR
