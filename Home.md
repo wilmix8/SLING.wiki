@@ -23,3 +23,7 @@ c) ECOMMERCE => ESTAR Programming
 D)  Advanced Business=> SDOLLAR Programming
 
 
+Note:
+=====
+
+RCSHARP Advanced Business: It is focused with JDollar(JWEB) Advanced Business.
