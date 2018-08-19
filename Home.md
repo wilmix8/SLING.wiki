@@ -1,6 +1,6 @@
 Welcome to the SLING wiki!
 =========================
-SLING
+
 
 SLING is powerful Programming Language invented in DOTWEB3.0(JWEB-JSLASH) by wilmix jemin j for
 
